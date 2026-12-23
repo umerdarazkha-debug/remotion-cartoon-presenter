@@ -218,6 +218,10 @@ The idea of a small cartoon host in the corner of an explainer video came from a
 
 The mouth shape names (`A` to `H` and `X`) follow the convention used by [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync). No Rhubarb code is used here.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT. Use it, change it, share it.
